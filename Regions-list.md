@@ -1,18 +1,18 @@
 | Regions  | Hemisphere | Measures
 | ------------- | ------------- |------------|
 | Non WM HypoIntensities | R,L  | V (WM Parcellation)|
-| Pallidum | R  | V (WM Parcellation)|
+| Pallidum | R,L  | V (WM Parcellation)|
 | Paracentral | R,L  | V (Cortical Parcellation), SA,CT |
-| Parahippocampal| R  | V (Cortical Parcellation), SA, CT|
+| Parahippocampal| R,L  | V (Cortical Parcellation), SA, CT|
 | Pars Opercularis| R,L  | V (Cortical Parcellation), SA, CT|
 | Pars Orbitalis | R,L  | V (Cortical Parcellation), SA, CT|
 | Pars Triangularis| R,L  | V (Cortical Parcellation), SA, CT|
 | Pericalcarine | R,L | V (Cortical Parcellation), SA, CT|
 | Postcentral| R,L  | V (Cortical Parcellation), SA, CT|
-| Posterior Cingulate| R  | V (Cortical Parcellation), SA, CT|
-| Precentral | R  | V (Cortical Parcellation), SA, CT|
-| Precuneus| R  | V (Cortical Parcellation), SA, CT|
-| Putamen| R  | V (WM Parcellation)|
+| Posterior Cingulate| R,L  | V (Cortical Parcellation), SA, CT|
+| Precentral | R,L  | V (Cortical Parcellation), SA, CT|
+| Precuneus| R,L  | V (Cortical Parcellation), SA, CT|
+| Putamen| R,L  | V (WM Parcellation)|
 | Rostral Anterior Cingulate | R,L  | V (Cortical Parcellation), SA, CT|
 | Rostral Middle Frontal | R,L  | V (Cortical Parcellation), SA, CT|
 | Superior Frontal | R,L  | V (Cortical Parcellation), SA, CT|
@@ -22,10 +22,10 @@
 | Temporal Pole | R,L  | V (Cortical Parcellation), SA, CT|
 | Icv |  NRL | V (Cortical Parcellation)|
 | Accumbens Area | R,L  | V (WM Parcellation)|
-| Thalamus | R  | V (WM Parcellation)|
+| Thalamus | R,L  | V (WM Parcellation)|
 | Transverse Temporal | R,L  | V (Cortical Parcellation), SA, CT|
-| Undetermined | R  | V (WM Parcellation)|
-| Unknown | R  | V (Cortical Parcellation), SA, CT|
+| Undetermined | R,L  | V (WM Parcellation)|
+| Unknown | R,L  | V (Cortical Parcellation), SA, CT|
 | Ventral DC| R,L  | V (Cortical Parcellation), SA, CT|
 | Vessel | R,L  | V (WM Parcellation)|
 | WM HypoIntensities | R, NRL,L  | V (WM Parcellation)|
@@ -40,17 +40,17 @@
 | Cerebellum WM | L,R  | V (WM Parcellation)|
 | Cerebral Cortex | L,R  | V (WM Parcellation)|
 | Cerebral WM | L,R  | V (WM Parcellation)|
-| Choroid Plexus | L  | V (WM Parcellation)|
-| Corpus Callosum | L  |  V (Cortical Parcellation), SA, CT|
-| Cuneus | L  | V (Cortical Parcellation), SA, CT|
+| Choroid Plexus | L,R  | V (WM Parcellation)|
+| Corpus Callosum | L,R  |  V (Cortical Parcellation), SA, CT|
+| Cuneus | L,R  | V (Cortical Parcellation), SA, CT|
 | Entorhinal | L,R | V (Cortical Parcellation), SA, CT|
 | Frontal Pole | L,R  | V (Cortical Parcellation), SA, CT|
 | Fusiform | L,R  | V (Cortical Parcellation), SA, CT|
-| Hemisphere | L  |  SA |
-| Hemisphere WM | L  | V (Cortical Parcellation)|
-| Hippocampus| L  | V (WM Parcellation)|
+| Hemisphere | L,R  |  SA |
+| Hemisphere WM | R,L  | V (Cortical Parcellation)|
+| Hippocampus| R,L  | V (WM Parcellation)|
 | Corpus Callosum Anterior | NRL  | V (WM Parcellation)|
-| Inferior Lateral Ventricle | L  | V (WM Parcellation)|
+| Inferior Lateral Ventricle | L,R  | V (WM Parcellation)|
 | Inferior Parietal | L,R  | V (Cortical Parcellation), SA, CT|
 | Inferior Temporal| L,R  | V (Cortical Parcellation), SA, CT|
 | Isthmus Cingulate| L,R  | V (Cortical Parcellation), SA, CT|
@@ -61,14 +61,14 @@
 | Medial Orbitofrontal | L,R  | V (Cortical Parcellation), SA, CT|
 | Middle Temporal | L,R  | V (Cortical Parcellation), SA, CT|
 | Corpus Callosum Central | NRL | V (WM Parcellation)|
-| Pallidum | L  | V (Cortical Parcellation), SA, CT|
-| Pallidum | L  | V (Cortical Parcellation), SA, CT|
-| Pallidum | L  | V (Cortical Parcellation), SA, CT|
-| Pallidum | L  | V (Cortical Parcellation), SA, CT|
-| Pallidum | L  | V (Cortical Parcellation), SA, CT|
-| Pallidum | L  | V (Cortical Parcellation), SA, CT|
-| Pallidum | L  | V (Cortical Parcellation), SA, CT|
-
+| Interior| L,R  | V (WM Parcellation)|
+| Corpus Callosum Mid Anterior | NRL  | (WM Parcellation)|
+| Corpus Callosum Mid Posterior | NRL  | V (WM Parcellation)|
+| Corpus Callosum Posterior | NRL  | V (WM Parcellation)|
+| Optic Chiasm | NRL  | V (WM Parcellation)|
+| Csf | NRL  | V (WM Parcellation)|
+| Fifth Ventricle | NRL  | V (WM Parcellation)|
+|Fourth Ventricle | NRL  | V (WM Parcellation)|
 
 Legend:
 
