@@ -49,7 +49,7 @@
 | Hemisphere | L  |  SA |
 | Hemisphere WM | L  | V (Cortical Parcellation)|
 | Hippocampus| L  | V (WM Parcellation)|
-| Corpus Callosum Anterior | L  | V (WM Parcellation)|
+| Corpus Callosum Anterior | NRL  | V (WM Parcellation)|
 | Inferior Lateral Ventricle | L  | V (WM Parcellation)|
 | Inferior Parietal | L,R  | V (Cortical Parcellation), SA, CT|
 | Inferior Temporal| L,R  | V (Cortical Parcellation), SA, CT|
